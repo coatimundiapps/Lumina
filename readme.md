@@ -2,8 +2,11 @@ Lumina is a user-friendly system cleaning utility designed for Deepin Linux.
 It scans your system for unnecessary files (caches, logs, temporary files,
 orphans, duplicates…) and helps you reclaim disk space — **safely**.
 
-Built with **GTK4** and **Python**, Lumina focuses on a clean UI,
+Rebuilt with **QT6** and **Python**, Lumina focuses on a clean UI,
 clear safety indicators, and full transparency about what gets deleted.
+
+For Deepin 25 and Deepin 27 (next version)
+X11 and Treealnd
 
 
 ![Lumina screenshot](/dashboard.png)
